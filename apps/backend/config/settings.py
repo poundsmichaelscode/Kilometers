@@ -158,6 +158,7 @@ INSTALLED_APPS += [
     "corsheaders",
     "apps.accounts",
     "apps.journeys",
+    "apps.transit",
 ]
 
 AUTH_USER_MODEL = "accounts.User"
